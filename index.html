@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background-color: #1c0329;
+            color: #e0dede;
+            padding: 1rem;
+            font-weight: 400;
+            width: 100vw;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Arial Narrow', Arial, sans-serif;
+        }
+        
+        h1 {
+            margin-bottom: 2rem;
+        }
+        
+        .box {
+            padding: 1rem 1.5rem;
+            background-color: #2b093d;
+            max-width: fit-content;
+            border-radius: 6px;
+            cursor: grab;
+            position: fixed;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Dragable notes</h1>
+    <div class="box" contenteditable="true">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente, doloribus.</div>
+    <div class="box" contenteditable="true">Lorem ipsum dolor sit amet.</div>
+    <div class="box" contenteditable="true">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eum recusandae nulla labore at cum amet.</div>
+</body>
+<script src="./script.js"></script>
+
+</html>
